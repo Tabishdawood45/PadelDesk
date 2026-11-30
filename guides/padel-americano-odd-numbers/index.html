@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="PadelDesk">
+<meta name="date" content="2026-11-30">
+<title>Padel Americano With an Odd Number of Players (5, 7, 9, 11)</title>
+<meta name="description" content="How to run a padel Americano with 5, 7, 9 or 11 players. The sit-out maths, which odd numbers work best, and how to keep the rotation fair.">
+<link rel="canonical" href="https://padeldesk.org/guides/padel-americano-odd-numbers/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/logo-180.png">
+<link rel="stylesheet" href="/assets/style.css">
+<meta property="og:title" content="Padel Americano With an Odd Number of Players (5, 7, 9, 11)">
+<meta property="og:description" content="How to run a padel Americano with 5, 7, 9 or 11 players: the sit-out maths, which odd numbers work best, how many rounds to play, and how to keep the rotation visibly fair.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://padeldesk.org/guides/padel-americano-odd-numbers/">
+<meta property="og:image" content="https://padeldesk.org/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Padel Americano With an Odd Number of Players (5, 7, 9, 11)">
+<meta name="twitter:description" content="How to run a padel Americano with 5, 7, 9 or 11 players: the sit-out maths, which odd numbers work best, how many rounds to play, and how to keep the rotation visibly fair.">
+<meta name="twitter:image" content="https://padeldesk.org/assets/og-default.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Padel Americano With an Odd Number of Players","description":"The sit-out maths for running a padel Americano with 5, 7, 9 or 11 players, and how to keep the rotation fair.","url":"https://padeldesk.org/guides/padel-americano-odd-numbers/","datePublished":"2026-11-30","publisher":{"@type":"Organization","name":"PadelDesk"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can you play a padel Americano with 5 players?","acceptedAnswer":{"@type":"Answer","text":"Yes, and five is one of the best odd numbers. Four play on the court and one rests each round. Over five rounds every player rests exactly once, so the rotation comes out perfectly even."}},{"@type":"Question","name":"How many rounds should I play with an odd number of players?","acceptedAnswer":{"@type":"Answer","text":"Play a number of rounds equal to your player count, or a multiple of it. With 5 players play 5 rounds, with 9 play 9. That is the point at which every player has sat out exactly the same number of times."}},{"@type":"Question","name":"What happens if someone arrives late to an Americano?","acceptedAnswer":{"@type":"Answer","text":"A latecomer should start on the group's current average sit-out count rather than zero. Otherwise the rotation treats them as the player most owed a rest, or most owed a game, and the balance breaks for everyone."}},{"@type":"Question","name":"Is 7 players a good number for an Americano?","acceptedAnswer":{"@type":"Answer","text":"It is the hardest common case. With one court only four play, so three people sit out every single round. If you can find an eighth player, do that. If not, consider shorter rounds so the waiting turns over faster."}},{"@type":"Question","name":"How do you stop the same person sitting out twice in a row?","acceptedAnswer":{"@type":"Answer","text":"Rank players by how many rounds they have already sat out and bench the ones who are owed a rest, breaking ties in favour of anyone who played the previous round. Our generator does this automatically and shows each player's running sit-out count."}}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="/"><span class="ball"></span>Padel<em>Desk</em></a>
+    <nav class="nav" aria-label="Main">
+      <a href="/americano-generator/">Americano Generator</a>
+      <a href="/padel-scorekeeper/">Score Counter</a>
+      <a href="/padel-level-converter/">Level Converter</a>
+      <a href="/padel-court-cost-calculator/">Court Cost</a>
+      <a href="/padel-racket-finder/">Racket Finder</a>
+      <a href="/guides/">Guides</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+<p class="crumbs"><a href="/">Home</a> › <a href="/guides/">Guides</a> › Odd Numbers of Players</p>
+<article class="narrow">
+
+<h1>Padel Americano with an odd number of players</h1>
+<p class="lead">Padel needs four players on court, so any group that is not a multiple of four has people sitting out. That is fine — a <strong>padel Americano with an odd number of players</strong> (5, 7, 9 or 11) works perfectly well. What matters is that the sit-outs are spread evenly, and that everyone can see they were.</p>
+
+<h2>The sit-out maths</h2>
+<p>Two numbers decide everything: how many players you have, and how many courts. Each court takes four players, and whoever is left over rests that round.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Players</th><th>Courts</th><th>Resting each round</th><th>Play this many rounds</th><th>Rests per player</th></tr></thead>
+<tbody>
+<tr><td>5</td><td>1</td><td>1</td><td>5</td><td>1</td></tr>
+<tr><td>7</td><td>1</td><td>3</td><td>7</td><td>3</td></tr>
+<tr><td>9</td><td>2</td><td>1</td><td>9</td><td>1</td></tr>
+<tr><td>11</td><td>2</td><td>3</td><td>11</td><td>3</td></tr>
+<tr><td>13</td><td>3</td><td>1</td><td>13</td><td>1</td></tr>
+<tr><td>15</td><td>3</td><td>3</td><td>15</td><td>3</td></tr>
+</tbody></table></div>
+<p>There is a simple rule hiding in that table: <strong>play as many rounds as you have players</strong>, and the sit-outs come out exactly even. Five players, five rounds. Nine players, nine rounds. Stop short of that and someone will have sat out more than someone else.</p>
+
+<h3>Some odd numbers are much kinder than others</h3>
+<p>Look at the "resting each round" column. Odd groups one above a multiple of four — 5, 9, 13 — only ever bench a single player. Odd groups three above — 7, 11, 15 — bench three people every round.</p>
+<p>So if you have seven players and one court, three of you are watching at any moment. That is the hardest common case in social padel. If an eighth player is findable, find them; it turns the worst number into the best one.</p>
+
+<!-- ADSENSE: in-article slot — paste ad unit code inside this div after approval -->
+<div class="ad-slot"></div>
+
+<h2>What "fair" actually means</h2>
+<p>Most groups think fairness means rotating in order. It does not, quite. Three things have to hold at once:</p>
+<ol>
+<li><strong>Nobody sits out twice before someone else has sat out once.</strong> This is the one players actually notice and the one that causes complaints.</li>
+<li><strong>Nobody sits out two rounds in a row</strong> unless the numbers make it unavoidable.</li>
+<li><strong>The running totals stay within one of each other</strong> at every point in the session, not just at the end.</li>
+</ol>
+<p>A rotation that only satisfies the third rule can still feel unfair, because players experience the session round by round rather than as a final tally. Keeping a visible sit-out count next to each name fixes most of the arguments before they start — people stop keeping score in their heads once they can see the real numbers.</p>
+
+<h2>Latecomers and drop-outs</h2>
+<p>This is where most rotations quietly break. Someone turns up at round four, and the system has no sit-out history for them.</p>
+<p>If the newcomer starts at zero sit-outs, they look like the player most overdue for a rest — so they get benched immediately, sometimes several rounds running, which is a strange welcome. Start them at zero in the other direction and they walk straight onto court while people who have been waiting carry on waiting.</p>
+<p class="notice"><strong>The fix:</strong> give a latecomer the group's current average sit-out count on arrival. They slot in as though they had been there since the first round, and nobody's position moves unfairly.</p>
+<p>The same logic applies in reverse when someone leaves early: pause them rather than deleting them, so the counts of everyone still playing are untouched.</p>
+
+<h2>Scoring when people sit out</h2>
+<p>A resting player scores nothing that round, which quietly penalises them in the standings through no fault of their own. Two common fixes:</p>
+<ul>
+<li><strong>Credit the round average.</strong> The resting player receives the average score of everyone who played that round. Fairest option, and the usual default.</li>
+<li><strong>Credit nothing and compare averages.</strong> Rank on points per round played rather than total points. Works, but is harder to explain mid-session.</li>
+</ul>
+<p>Either is defensible. What matters is deciding before round one, not after someone notices they are losing because they sat out twice.</p>
+
+<h2>Let the generator handle it</h2>
+<p>Our free <a href="/americano-generator/">padel Americano generator</a> takes any player count — odd or even — and handles the rotation: it spreads sit-outs evenly, never benches the same person twice in a row unless the maths forces it, shows a running sit-out count beside every name, and puts latecomers on the group average automatically. It also shows who is resting next, so the organiser does not have to be the one delivering the news.</p>
+<p class="notice ok"><strong>Try it with your group:</strong> <a class="btn btn-primary btn-sm" href="/americano-generator/" style="margin-left:6px">Open the Americano generator →</a></p>
+
+<h2>Related reading</h2>
+<ul>
+<li><a href="/guides/what-is-padel-americano/">What is a padel Americano?</a> — the format explained from scratch</li>
+<li><a href="/guides/how-many-rounds-padel-americano/">How many rounds and points?</a> — fitting a session into your booking</li>
+<li><a href="/americano/10-players/">Americano for 10 players</a> — the even-numbered equivalent</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<details class="faq"><summary>Can you play a padel Americano with 5 players?</summary><div>Yes, and it is one of the best odd numbers to have. Four play, one rests, and after five rounds everyone has rested exactly once.</div></details>
+<details class="faq"><summary>How many rounds should I play with an odd number?</summary><div>As many rounds as you have players, or a multiple of that. Five players, five rounds. Eleven players, eleven rounds. That is where the sit-outs even out exactly.</div></details>
+<details class="faq"><summary>Is 7 players workable on one court?</summary><div>Workable but awkward — three people sit out every round. Shorter rounds help the waiting turn over faster. An eighth player helps far more.</div></details>
+<details class="faq"><summary>What do I do when someone arrives late?</summary><div>Give them the group's current average sit-out count rather than starting them at zero, so the rotation treats them as if they had been there all along.</div></details>
+<details class="faq"><summary>Should resting players get points?</summary><div>Crediting them the round average is the usual and fairest choice. The alternative is ranking on points per round played. Agree which one before you start.</div></details>
+
+</article>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="cols">
+      <div><strong style="color:#fff;font-size:.95rem;display:block;margin-bottom:8px">Tools</strong><ul>
+        <li><a href="/americano-generator/">Americano Generator</a></li>
+        <li><a href="/padel-scorekeeper/">Padel Score Counter</a></li>
+        <li><a href="/padel-level-converter/">Level Converter</a></li>
+        <li><a href="/padel-court-cost-calculator/">Court Cost Calculator</a></li>
+        <li><a href="/padel-racket-finder/">Racket Finder</a></li>
+      </ul></div>
+      <div><strong style="color:#fff;font-size:.95rem;display:block;margin-bottom:8px">Guides</strong><ul>
+        <li><a href="/guides/what-is-padel-americano/">What is Padel Americano?</a></li>
+        <li><a href="/guides/americano-vs-mexicano/">Americano vs Mexicano</a></li>
+        <li><a href="/guides/star-point-rule-padel/">The Star Point Rule</a></li>
+        <li><a href="/guides/how-many-rounds-padel-americano/">How Many Rounds?</a></li>
+      </ul></div>
+      <div><strong style="color:#fff;font-size:.95rem;display:block;margin-bottom:8px">PadelDesk</strong><ul>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/contact/">Contact</a></li>
+        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+        <li><a href="/terms/">Terms of Use</a></li>
+      </ul></div>
+    </div>
+    <div class="fine">© 2026 PadelDesk.org · Free padel tools for players and organisers worldwide.</div>
+  </div>
+</footer>
+
+</body>
+</html>

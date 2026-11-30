@@ -48,8 +48,20 @@
       gender: (n && n.gender) || null,          // 'M' | 'W' | null
       level: (n && n.level) || null,            // 1-10 | null
       active: true,
-      joined: st.rounds.length                   // 0-based round index they joined before
+      joined: st.rounds.length,                  // 0-based round index they joined before
+      restBaseline: 0                            // sit-out credit for latecomers (see below)
     };
+    // A player joining mid-session has sat out zero rounds, which would otherwise
+    // make them the "fairest" choice to bench and get them benched repeatedly.
+    // Start them on the group's current average instead, so they slot in as if
+    // they had been there all along.
+    if (st.rounds.length > 0) {
+      const present = st.players.filter(x => x.active);
+      if (present.length) {
+        const total = present.reduce((sum, x) => sum + rawRestCount(st, x.id) + (x.restBaseline || 0), 0);
+        p.restBaseline = Math.round(total / present.length);
+      }
+    }
     st.players.push(p);
     if (st.format === 'team') buildTeams(st);
     return p;
@@ -81,8 +93,15 @@
     return { partner, opp };
   }
 
-  function restCount(st, id) {
+  // Rounds this player has actually sat out — what the group sees on screen.
+  function rawRestCount(st, id) {
     return st.rounds.reduce((n, r) => n + (r.resting.includes(id) ? 1 : 0), 0);
+  }
+  // Rest count used for fairness decisions: actual sit-outs plus the joining
+  // baseline, so latecomers are neither benched on arrival nor given priority.
+  function restCount(st, id) {
+    const p = st.players.find(x => x.id === id);
+    return rawRestCount(st, id) + ((p && p.restBaseline) || 0);
   }
   function restedLastRound(st, id) {
     const last = st.rounds[st.rounds.length - 1];
@@ -430,6 +449,6 @@
     createState, addPlayer, setActive, generateRound, previewResters,
     setScore, standings, teamStandings, planner, parseNames,
     whatsappText, privacyNames, snapshot, encodeSnapshot, decodeSnapshot,
-    getCounts, restCount, ROUND_MINUTES
+    getCounts, restCount, rawRestCount, ROUND_MINUTES
   };
 }));

@@ -227,10 +227,14 @@
   function renderManage() {
     const box = $('playerList');
     let html = '';
+    const played = APP.st.rounds.length > 0;
     APP.st.players.forEach(p => {
+      const sat = E.rawRestCount(APP.st, p.id);
       html += '<div class="match" style="padding:8px 12px"><span class="team">' + esc(p.name) +
         (p.level ? ' <span class="pill">lvl ' + p.level + '</span>' : '') +
         (p.gender ? ' <span class="muted small">' + (p.gender === 'M' ? '♂' : '♀') + '</span>' : '') +
+        (played ? ' <span class="pill" title="Rounds sat out so far">' + sat + ' sit-out' + (sat === 1 ? '' : 's') + '</span>' : '') +
+        (p.joined > 0 ? ' <span class="muted small" title="Joined partway through — started on the group average so the rotation stays fair">joined R' + (p.joined + 1) + '</span>' : '') +
         (!p.active ? ' <span class="muted small">(paused)</span>' : '') + '</span>' +
         '<button class="btn btn-sm ' + (p.active ? 'btn-danger' : 'btn-soft') + '" data-id="' + p.id + '">' + (p.active ? 'Pause' : 'Bring back') + '</button></div>';
     });

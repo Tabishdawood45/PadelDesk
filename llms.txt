@@ -18,6 +18,9 @@ PadelDesk builds free padel tools that run entirely in your browser. The site co
 - [Americano vs Mexicano](https://padeldesk.org/guides/americano-vs-mexicano/): The difference between the two formats and which to choose.
 - [The Star Point Rule](https://padeldesk.org/guides/star-point-rule-padel/): The 2026 FIP deuce rule explained with examples.
 - [How Many Rounds?](https://padeldesk.org/guides/how-many-rounds-padel-americano/): Session planning by time and player count.
+- [Padel Scoring Explained](https://padeldesk.org/guides/padel-scoring-explained/): Points, games, sets, tie-breaks, serving rules and the three 2026 deuce formats.
+- [Odd Numbers of Players](https://padeldesk.org/guides/padel-americano-odd-numbers/): Sit-out maths for 5, 7, 9 and 11 players, and how to keep the rotation fair.
+- [How to Organise an Americano](https://padeldesk.org/guides/how-to-organise-padel-americano/): Booking, sign-ups, no-shows, latecomers, round timing and fair rotation.
 
 ## Player Count Guides
 
