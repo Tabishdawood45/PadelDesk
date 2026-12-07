@@ -24,9 +24,13 @@ PadelDesk builds free padel tools that run entirely in your browser. The site co
 
 ## Player Count Guides
 
+- [5 Players](https://padeldesk.org/americano/5-players/)
 - [6 Players](https://padeldesk.org/americano/6-players/)
+- [7 Players](https://padeldesk.org/americano/7-players/)
 - [8 Players](https://padeldesk.org/americano/8-players/)
+- [9 Players](https://padeldesk.org/americano/9-players/)
 - [10 Players](https://padeldesk.org/americano/10-players/)
+- [11 Players](https://padeldesk.org/americano/11-players/)
 - [12 Players](https://padeldesk.org/americano/12-players/)
 - [14 Players](https://padeldesk.org/americano/14-players/)
 - [16 Players](https://padeldesk.org/americano/16-players/)
